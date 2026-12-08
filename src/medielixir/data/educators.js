@@ -1,0 +1,10 @@
+import { IMG } from "./media.js";
+
+export const buildEducators = () => [
+  { id: "e1", name: "Dr. Rajesh Kulkarni", image: IMG.p3, designation: "Senior Interventional Cardiologist", specialization: "Cardiology", qualification: "MD, DM, FACC", experience: "22 years", email: "rajesh.kulkarni@medielixir.com", bio: "Leads the structural heart programme at a tertiary centre in Mumbai and has trained over 300 cardiology fellows in complex coronary interventions." },
+  { id: "e2", name: "Dr. Sunita Venkataraman", image: IMG.p4, designation: "Professor of Neurology", specialization: "Neurology", qualification: "MD, DM (Neurology)", experience: "18 years", email: "sunita.v@medielixir.com", bio: "Stroke neurologist and researcher focused on acute stroke pathways and tele-neurology for tier-2 cities." },
+  { id: "e3", name: "Dr. Amitabh Ghosh", image: IMG.p1, designation: "Head of Medical Oncology", specialization: "Oncology", qualification: "MD, DM, ECMO", experience: "20 years", email: "amitabh.ghosh@medielixir.com", bio: "Works on precision oncology and immunotherapy protocols, with a special interest in breast and lung cancers." },
+  { id: "e4", name: "Dr. Lakshmi Menon", image: IMG.p2, designation: "Consultant Endocrinologist", specialization: "Endocrinology", qualification: "MD, DM (Endocrinology)", experience: "15 years", email: "lakshmi.menon@medielixir.com", bio: "Runs a high-volume diabetes and thyroid clinic and writes national practice recommendations on type 2 diabetes." },
+  { id: "e5", name: "Dr. Imran Qureshi", image: IMG.p5, designation: "Consultant Gastroenterologist", specialization: "Gastroenterology", qualification: "MD, DM, FASGE", experience: "16 years", email: "imran.qureshi@medielixir.com", bio: "Advanced endoscopist teaching therapeutic endoscopy and the management of inflammatory bowel disease." },
+  { id: "e6", name: "Dr. Neha Joshi", image: IMG.p6, designation: "Paediatric Intensivist", specialization: "Pediatrics", qualification: "MD, FNB (PICU)", experience: "12 years", email: "neha.joshi@medielixir.com", bio: "Trains paediatricians in emergency stabilisation, fluid management and paediatric sepsis bundles." },
+];
